@@ -1,0 +1,33 @@
+body {
+    /* font-family: 'Trebuchet MS', sans-serif; */
+    background: linear-gradient(to bottom, #002147, #305071);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+  }
+
+  .container {
+    display: flex;
+    height: 100vh;
+  }
+/*   
+  .sidebar {
+    width: 230px;
+    background:  linear-gradient(to bottom, #002147, #305071) ;
+    color: white;
+    padding: 20px;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    overflow-y: auto;
+    scrollbar-width: none;    
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;  
+    top: 0;
+    left: 0;
+  } */
